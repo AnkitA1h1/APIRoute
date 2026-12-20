@@ -1,0 +1,1 @@
+UPDATE management_users SET enabled = TRUE, updated_at = NOW();
